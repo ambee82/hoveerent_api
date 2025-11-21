@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30px" height="30px" viewBox="0 0 30 30" version="1.1">
+<g id="surface1">
+<path style="fill-rule:evenodd;fill:rgb(100%,100%,100%);fill-opacity:1;stroke-width:0.024;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 10 5 C 7.2375 5 5 7.2375 5 10 C 5 12.7625 7.2375 15 10 15 C 11.38125 15 12.628125 14.440625 13.534375 13.534375 C 14.440625 12.628125 15 11.38125 15 10 C 15 7.2375 12.7625 5 10 5 Z M 3 10 C 3 6.134375 6.134375 3 10 3 C 13.865625 3 17 6.134375 17 10 C 17 11.571875 16.48125 13.025 15.60625 14.190625 L 20.70625 19.29375 C 21.096875 19.684375 21.096875 20.315625 20.70625 20.70625 C 20.315625 21.096875 19.684375 21.096875 19.29375 20.70625 L 14.190625 15.60625 C 13.025 16.48125 11.571875 17 10 17 C 6.134375 17 3 13.865625 3 10 Z M 3 10 " transform="matrix(1.25,0,0,1.25,0,0)"/>
+</g>
+</svg>
